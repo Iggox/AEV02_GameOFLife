@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Juego de la Vida</title>
+    <style>
+      canvas {
+        border: 1px solid;
+        image-rendering: pixelated;
+      }
+      body {
+        margin: 16px;
+        font-family: system-ui, sans-serif;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Juego de la Vida</h1>
+    <canvas id="life" width="640" height="480"></canvas>
+    <button id="resetBtn">Reiniciar</button>
+    <button id="limpiarBtn">Limpiar</button>
+    <button id="patronesClasicos">Crear patrones clásicos</button>
+    <p id="info">Generación: <b id="numeroGen">X</b></p>
+    <script src="./main.js"></script>
+  </body>
+</html>
